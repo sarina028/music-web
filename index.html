@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/setting.css" />
+    <link rel="stylesheet" href="./remixicon/fonts/remixicon.css" />
+    <link rel="shortcut icon" href="./img/016.png" />
+  </head>
+  <body>
+    <!--header -->
+
+    <div
+      class="warpper w-[100%] h-auto xl:bg-white lg:bg-white md:bg-white sm:bg-white bg-white"
+    >
+      <div class="menu w-[100%] h-[60px] bg-black">
+        <div
+          class="menu_xs_sm flex flex-row items-center justify-between md:hidden lg:hidden xl:hidden relative"
+        >
+          <div class="ham w-[33px] h-[32px] mt-[10px] ml-[10px]">
+            <i
+              class="ri-menu-fill text-[30px] text-center cursor-pointer text-white"
+            ></i>
+            <div
+              class="someun w-[220px] h-0 text-center top-12 overflow-hidden bg-black backdrop-blur-md border absolute border-black rounded-lg"
+            >
+              <ul>
+                <li class="leading-10 p-2">
+                  <a class="text-white" href="#">HOME</a>
+                </li>
+                <li class="leading-10 p-2">
+                  <a class="text-white" href="#">ABOUT</a>
+                </li>
+                <li class="leading-10 p-2">
+                  <a class="text-white" href="#">CONTACT</a>
+                </li>
+                <li class="leading-10 p-2">
+                  <a class="text-white" href="#">CALL</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="logo w-[60px] h-[50px] text-center">
+            <i class="ri-album-fill text-[50px] text-white"></i>
+          </div>
+          <div class="serch w-8 h-8 text-center cursor-pointer mt-3">
+            <i class="ri-music-ai-line text-[25px] text-white"></i>
+          </div>
+        </div>
+
+        <div
+          class="menu-md-lg-xl hidden md:flex flex-row items-center justify-center w-full"
+        >
+          <div class="menu1">
+            <ol
+              class="flex flex-row items-center gap-8 text-white text-[15px] mt-5"
+            >
+              <li><a class="text-white" href="#">HOME</a></li>
+              <li><a class="text-white" href="#">ABOUT</a></li>
+              <li><a class="text-white" href="#">CONTACT</a></li>
+              <li><a class="text-white" href="#">CALL</a></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <!--box 1 -->
+      <div class="bg-white min-h-screen flex items-center justify-center px-6">
+        <div
+          class="max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 items-center gap-10"
+        >
+          <div class="space-y-6 text-center md:text-left">
+            <h1
+              class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-black"
+            >
+              Record <br />& vinyl <br />
+              market
+            </h1>
+            <p class="text-gray-600 max-w-md mx-auto md:mx-0">
+              Expand your vinyl record collection and find the perfect record
+              player with us
+            </p>
+
+            <div>
+              <a
+                href="#"
+                class="inline-flex items-center justify-between px-6 py-3 rounded-full border border-gray-300 text-lg font-medium shadow-sm hover:bg-gray-100 transition"
+              >
+                <span>select in the catalog</span>
+                <span
+                  class="ml-3 w-10 h-10 flex items-center justify-center rounded-full bg-black text-white"
+                >
+                  ➝
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="flex justify-center md:justify-end">
+            <img
+              src="./img/013.png"
+              alt="Vinyl Record"
+              class="w-64 md:w-80 lg:w-[28rem] xl:w-[32rem] object-contain"
+            />
+          </div>
+        </div>
+      </div>
+      <!--box 2 -->
+
+      <div class="flex items-center justify-between mb-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-black ml-5 mt-3">
+          New products
+        </h2>
+        <button
+          id="searchBtn"
+          class="bg-black text-white px-5 py-2 rounded-full hover:bg-gray-800 transition mr-5 mt-5"
+        >
+          Search
+        </button>
+      </div>
+      <div
+        id="albumGrid"
+        class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-4 p-[20px]"
+      ></div>
+      <!--box 3 -->
+
+      <div class="flex items-center justify-between mt-[50px]">
+        <h2 class="text-4xl font-bold ml-6">record</h2>
+
+        <div class="flex gap-2 items-center">
+          <button
+            id="sortAsc"
+            class="bg-black text-white px-4 py-2 rounded-full hover:bg-gray-800 transition text-sm"
+          >
+            Sort ↑
+          </button>
+
+          <button
+            id="sortDesc"
+            class="bg-black text-white px-4 py-2 rounded-full hover:bg-gray-800 transition text-sm"
+          >
+            Sort ↓
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="recordGrid"
+        class="grid grid-cols-2 md:grid-cols-4 gap-5 mt-5"
+      ></div>
+      <!--footer -->
+
+      <footer class="bg-black text-white py-6 mt-10">
+        <div class="container mx-auto text-center">
+          <div class="flex justify-center gap-6 text-2xl mb-4">
+            <a href="#" class="hover:text-gray-400">
+              <i class="ri-instagram-fill text-white"></i>
+            </a>
+            <a href="#" class="hover:text-gray-400">
+              <i class="ri-youtube-fill text-white"></i>
+            </a>
+            <a href="#" class="hover:text-gray-400">
+              <i class="ri-pinterest-fill text-white"></i>
+            </a>
+            <a href="#" class="hover:text-gray-400">
+              <i class="ri-tiktok-fill text-white"></i>
+            </a>
+          </div>
+          <p class="text-sm">&copy; 2025 Your Website. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

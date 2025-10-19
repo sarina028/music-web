@@ -1,0 +1,31 @@
+@font-face {
+  font-family: a;
+  src: url(/font/DMSerifText-Italic.ttf);
+}
+@font-face {
+  font-family: b;
+  src: url(/font/DMSerifText-Regular.ttf);
+}
+
+* {
+  text-decoration: none;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.submenu a,
+.menu1 a {
+  font-family: a;
+}
+.serch i:hover,
+.ham i:hover {
+  color: rgb(210, 193, 193);
+  transition: 500ms;
+}
+.menu1 a:hover,
+.submenu a {
+  color: rgb(173, 168, 168);
+  transition: 500ms;
+}
